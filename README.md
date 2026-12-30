@@ -41,7 +41,6 @@ Many fraud tools learn from customers with long financial histories. A 19-year-o
 | [Malware analysis](https://github.com/CySam001/BlankGrabber-Malware-Analysis-) | A password stealer that goes after Windows Defender, and a phishing page hiding behind a CAPTCHA |
 | [PhishShield](https://github.com/CySam001/PhishShield-DApp-Guardian) | A Chrome extension that spots fake crypto sites |
 | [Home SOC lab](https://github.com/CySam001/SOC-Lab-TheHive-Wazuh-Cassandra-Elasticsearch-Kali) | Wazuh and TheHive on one virtual machine, including what broke |
-| [Lab enumeration](https://github.com/CySam001/pentest-enum-report-full) | What an old server gives away before you log in |
 
 ## Say hello
 
